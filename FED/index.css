@@ -1,0 +1,18 @@
+/* default styles */
+body, .light {
+  background: #ffffff;
+  color: #000000;
+  transition: 0.3s;
+}
+
+.dark {
+  background: #121212;
+  color: #ffffff;
+  transition: 0.3s;
+}
+
+/* Optional: button styling */
+button {
+  margin: 20px;
+  padding: 10px 20px;
+}

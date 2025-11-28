@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Light/Dark Mode</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial;
+      transition: 0.3s;
+    }
+
+    .light {
+      background: white;
+      color: black;
+    }
+
+    .dark {
+      background: #121212;
+      color: white;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+
+<body class="light">
+
+  <button id="toggleBtn">Switch to Dark Mode</button>
+
+  <h1>KL Student Portal</h1>
+  <p>This is a simple light/dark mode example using normal HTML.</p>
+
+  <script>
+    const body = document.body;
+    const btn = document.getElementById("toggleBtn");
+
+    btn.addEventListener("click", () => {
+      if (body.classList.contains("light")) {
+        body.classList.replace("light", "dark");
+        btn.textContent = "Switch to Light Mode";
+      } else {
+        body.classList.replace("dark", "light");
+        btn.textContent = "Switch to Dark Mode";
+      }
+    });
+  </script>
+
+</body>
+</html>
